@@ -10,7 +10,7 @@
   "license": "ISC",
   "description": "* [📘 How to use](https://zenn.dev/zenn/articles/zenn-cli-guide)",
   "dependencies": {
-    "zenn-cli": "^0.4.5"
+    "zenn-cli": "^0.5.20"
   },
   "repository": {
     "type": "git",
